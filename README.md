@@ -1,6 +1,6 @@
 # Premature Problem-Solving Detector
 
-**ARI 510 · Group 5 · University of Michigan–Flint**
+**ARI 510 · Group 5 · University of Michigan**
 
 A browser-based binary text classifier that predicts whether a counseling response offers solution-directed guidance before adequately acknowledging a person's emotional concern. For research and educational purposes only; use fictional inputs, never confidential or real patient information.
 
