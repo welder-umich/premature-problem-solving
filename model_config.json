@@ -1,0 +1,5 @@
+{
+  "bert_model": "bert-base-uncased",
+  "revision": "main",
+  "max_length": 512
+}
